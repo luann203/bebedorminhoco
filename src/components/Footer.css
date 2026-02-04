@@ -1,0 +1,32 @@
+.footer {
+  padding: 40px 0;
+  background: var(--color-dark);
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+}
+
+.footer-info {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer-links {
+  font-size: 0.9rem;
+}
+
+.footer-links a {
+  color: var(--color-primary);
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-links span {
+  margin: 0 8px;
+  opacity: 0.6;
+}

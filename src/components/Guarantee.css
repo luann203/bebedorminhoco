@@ -1,0 +1,85 @@
+.guarantee {
+  padding: 64px 0;
+  background: linear-gradient(160deg, #2a9d8f 0%, #238276 50%, #1d6b62 100%);
+  color: white;
+  text-align: center;
+}
+
+.guarantee-seal {
+  margin: 0 auto 28px;
+  display: inline-flex;
+}
+
+.guarantee-seal-ring {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.85) 100%);
+  padding: 6px;
+  box-shadow:
+    0 4px 20px rgba(0, 0, 0, 0.12),
+    0 0 0 1px rgba(255, 255, 255, 0.3) inset,
+    0 2px 4px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.guarantee-seal-body {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: linear-gradient(165deg, #fffef9 0%, #faf8f2 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) inset;
+}
+
+.guarantee-seal-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #2a9d8f, #238276);
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+  line-height: 0;
+  box-shadow: 0 2px 8px rgba(42, 157, 143, 0.35);
+  padding-bottom: 2px;
+}
+
+.guarantee-seal-days {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #1d6b62;
+  line-height: 1.1;
+  letter-spacing: 0.03em;
+}
+
+.guarantee-seal-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #2a9d8f;
+  letter-spacing: 0.12em;
+  text-transform: lowercase;
+  margin-top: 1px;
+}
+
+.guarantee-title {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: 16px;
+}
+
+.guarantee-text {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
