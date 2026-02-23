@@ -2,49 +2,49 @@ import './Testimonials.css'
 
 const testimonials = [
   {
-    text: 'Em menos de 2 semanas meu bebê passou a dormir a noite inteira. Eu não acreditava que era possível! Recuperei meu sono e minha sanidade. Recomendo demais.',
+    text: 'In less than 2 weeks my baby started sleeping through the night. I couldn\'t believe it was possible! I got my sleep and my sanity back. Highly recommend.',
     author: 'Ariela',
-    role: 'Mãe do Noah',
+    role: "Noah's mom",
   },
   {
-    text: 'Estava exausta, no limite. O método me deu clareza e um passo a passo que funcionou. Hoje meu filho dorme mais de 10 horas e acordamos todos felizes.',
+    text: 'I was exhausted, at my limit. The method gave me clarity and a step-by-step that worked. Now my son sleeps over 10 hours and we all wake up happy.',
     author: 'Deborah',
-    role: 'Mãe do Benício',
+    role: "Benício's mom",
   },
   {
-    text: 'Seguindo as etapas com calma, em poucos dias já vimos diferença. A consultora tirou todas as minhas dúvidas. Vale cada centavo!',
+    text: 'Following the steps calmly, we saw a difference in just a few days. The consultant answered all my questions. Worth every penny!',
     author: 'Margarida',
-    role: 'Mãe da Alice',
+    role: "Alice's mom",
   },
   {
-    text: 'Meu bebê acordava a cada 2 horas. Depois do curso, em cerca de 15 dias, passou a dormir 11h seguidas. Mudou nossa vida em casa.',
+    text: 'My baby used to wake every 2 hours. After the course, in about 15 days, he was sleeping 11 hours straight. It changed our life at home.',
     author: 'Vanect',
-    role: 'Mãe da Luna',
+    role: "Luna's mom",
   },
   {
-    text: 'Adiei por meses com medo de não dar certo. Quando comecei, me arrependi de não ter feito antes. Método gentil e que realmente funciona.',
+    text: 'I put it off for months, afraid it wouldn\'t work. When I started, I regretted not doing it sooner. A gentle method that really works.',
     author: 'Melinas',
-    role: 'Mãe do Theo',
+    role: "Theo's mom",
   },
   {
-    text: 'Finalmente consegui organizar a rotina do meu bebê. As sonecas e o sono noturno se encaixaram. Sou outra pessoa e ele também!',
+    text: 'I finally managed to organize my baby\'s routine. Naps and nighttime sleep fell into place. I\'m a different person and so is he!',
     author: 'Nat',
-    role: 'Mãe da Helena',
+    role: "Helena's mom",
   },
   {
-    text: 'Tinha dúvidas se ia funcionar pro meu caso. Acompanhei as aulas, tirei dúvidas e hoje temos noites de sono de verdade. Gratidão!',
+    text: 'I had doubts it would work for my case. I followed the lessons, asked questions, and now we have real nights of sleep. So grateful!',
     author: 'Tmello',
-    role: 'Mãe do Gael',
+    role: "Gael's mom",
   },
   {
-    text: 'O ambiente de sono fez toda a diferença! Seguindo as orientações do quarto e dos rituais, meu bebê passou a dormir muito melhor.',
+    text: 'The sleep environment made all the difference! Following the room and routine tips, my baby started sleeping much better.',
     author: 'Camila',
-    role: 'Mãe do Arthur',
+    role: "Arthur's mom",
   },
   {
-    text: 'Depois de meses dormindo mal, em 10 dias já estávamos em outra. O suporte é incrível e o método é super claro. Indico para todas!',
+    text: 'After months of bad sleep, in 10 days we were in a different place. The support is amazing and the method is super clear. I recommend it to everyone!',
     author: 'Renata',
-    role: 'Mãe da Sofia',
+    role: "Sofia's mom",
   },
 ]
 
@@ -52,11 +52,11 @@ export default function Testimonials() {
   return (
     <section className="testimonials">
       <div className="container">
-        <h2 className="testimonials-title">Será que funciona mesmo?</h2>
+        <h2 className="testimonials-title">Does it really work?</h2>
         <p className="testimonials-intro">
-          O método é feito com base na neurociência e psicopedagogia, utilizando uma metodologia 
-          que respeita a individualidade de cada bebê. <strong>São mais de 100 mil famílias</strong> que 
-          criaram os seus bebês dorminhocos, veja alguns relatos:
+          The method is based on neuroscience and psychopedagogy, using an approach
+          that respects each baby's individuality. <strong>Over 100,000 families</strong> have
+          raised their sleepy babies—here are some of their stories:
         </p>
         <div className="testimonials-grid">
           {testimonials.map((item, i) => (
@@ -71,8 +71,8 @@ export default function Testimonials() {
           ))}
         </div>
         <div className="testimonials-cta-wrap">
-          <a href="https://pay.hotmart.com/V89990767F?checkoutMode=10" className="btn-primary testimonials-cta" target="_blank" rel="noopener noreferrer">
-            Sim, quero o meu bebê dorminhoco
+          <a href="https://pay.hotmart.com/I103988905G?checkoutMode=10" className="btn-primary testimonials-cta" target="_blank" rel="noopener noreferrer">
+            Yes, I want my sleepy baby
           </a>
         </div>
       </div>

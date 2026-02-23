@@ -2,178 +2,177 @@ import './CourseModules.css'
 
 const modules = [
   {
-    title: 'Módulo Base',
+    title: 'Base Module',
     emoji: '💝',
     content: (
       <>
-        <p>Primeiro você recebe a sua apostila com o Plano de Sono do Bebê e agora então, iniciamos as aulas!</p>
-        <p>Aqui eu te mostro:</p>
+        <p>First you receive your workbook with the Baby Sleep Plan, and then we start the lessons!</p>
+        <p>Here I show you:</p>
         <ul>
-          <li>A apresentação da plataforma e como será o funcionamento das aulas;</li>
-          <li>O que esperar deste método;</li>
-          <li>Os benefícios do sono;</li>
-          <li>Os malefícios da privação do sono;</li>
+          <li>Platform overview and how the lessons work;</li>
+          <li>What to expect from this method;</li>
+          <li>The benefits of sleep;</li>
+          <li>The downsides of sleep deprivation;</li>
         </ul>
         <p>
-          Você vai sair deste módulo inicial, tendo a CERTEZA de que não apenas o seu bebê, 
-          mas os pais também precisam dormir!
+          You'll finish this initial module knowing for sure that not only your baby,
+          but the parents too need to sleep!
         </p>
       </>
     ),
   },
   {
-    title: 'Etapa 1 – Fatores biológicos do Sono',
+    title: 'Step 1 – Biological Factors of Sleep',
     emoji: '⏰',
     content: (
       <>
-        <p>Aqui você vai aprender como manter o seu bebê dormindo +/- 12 horas por noite!</p>
+        <p>Here you'll learn how to get your baby sleeping around 12 hours per night!</p>
         <ul>
-          <li>Vou te ensinar como organizar o Ciclo Circadiano do seu bebê;</li>
-          <li>Explicar de quantas horas de sono ele precisa;</li>
-          <li>Qual o melhor horário para iniciar o sono noturno, de acordo com cada família,</li>
-          <li>Como mudar o horário de dormir do seu bebê, caso deseje;</li>
-          <li>Vai descobrir se a Fórmula sustenta mais que o leite materno e se precisa acordar o bebê de madrugada para mamar.</li>
+          <li>I'll teach you how to organize your baby's circadian rhythm;</li>
+          <li>Explain how many hours of sleep they need;</li>
+          <li>The best time to start nighttime sleep, according to each family;</li>
+          <li>How to change your baby's bedtime if you want to;</li>
+          <li>You'll find out if formula keeps baby full longer than breastmilk and whether you need to wake baby at night to feed.</li>
         </ul>
         <p>
-          Você vai sair deste módulo, com o seu bebê dormindo cerca de 12 horas de sono, que é o que ele precisa!
+          You'll finish this module with your baby sleeping about 12 hours of sleep—what they need!
           <br /><br />
-          "Mas serão horas seguidas Karlinha? Sem mamar?" 😱
+          "But will it be straight through, Karlinha? No nursing?" 😱
           <br />
-          AINDA não! 😉
+          NOT yet! 😉
         </p>
       </>
     ),
   },
   {
-    title: 'Etapa 2 – Sonecas e tempo acordado do bebê',
+    title: 'Step 2 – Naps and baby wake windows',
     emoji: '😴',
     content: (
       <>
-        <p>Vamos entender e organizar a rotina diária do seu bebê.</p>
+        <p>We'll understand and organize your baby's daily routine.</p>
         <ul>
-          <li>Vai aprender sobre os horários das sonecas;</li>
-          <li>Sinais de sono do seu bebê;</li>
-          <li>Até que horas, durante o dia, o bebê pode fazer a soneca para não atrapalhar o sono noturno;</li>
-          <li>O que fazer no tempo acordado do bebê</li>
-          <li>E como eles precisam de previsibilidade e ordem, para ficarem tranquilos.</li>
+          <li>You'll learn about nap schedules;</li>
+          <li>Your baby's sleep cues;</li>
+          <li>How late in the day baby can nap without affecting nighttime sleep;</li>
+          <li>What to do during baby's wake time;</li>
+          <li>And how they need predictability and order to stay calm.</li>
         </ul>
-        <p>Você vai sair deste módulo com o dia do seu bebê todo organizado. Uma rotina para o dia inteiro!</p>
+        <p>You'll finish this module with your baby's whole day organized. A routine for the entire day!</p>
       </>
     ),
   },
   {
-    title: 'Etapa 3 - Ambiente perfeito para um sono de qualidade',
+    title: 'Step 3 - The perfect environment for quality sleep',
     emoji: '🛏️',
     content: (
       <>
-        <p>Aqui trabalharemos o passo a passo completo de um ambiente seguro e adequado para o bebê dormir bem.</p>
+        <p>Here we cover the complete step-by-step for a safe, suitable sleep environment for your baby.</p>
         <ul>
-          <li>Você verá mais sobre a temperatura ideal do quarto;</li>
-          <li>Ambientes com barulho;</li>
-          <li>Como manter o berço seguro para o sono;</li>
-          <li>E como fazer os rituais de sono.</li>
+          <li>You'll learn about the ideal room temperature;</li>
+          <li>Noise and environment;</li>
+          <li>How to keep the crib safe for sleep;</li>
+          <li>And how to do bedtime routines.</li>
         </ul>
         <p>
-          Aqui, seus bebês colherão os frutos de ter um ambiente perfeito para um sono de qualidade. 
-          Pois acredite: o lugarzinho físico em que ele dorme, tem muita influência!
+          Here, your baby will benefit from having a perfect environment for quality sleep.
+          Believe it: the physical place they sleep in makes a big difference!
         </p>
       </>
     ),
   },
   {
-    title: 'Etapa 4 – Parte Emocional',
+    title: 'Step 4 – Emotional Side',
     emoji: '💕',
     content: (
       <>
-        <p>Te daria toda a orientação sobre a parte emocional do seu bebê!</p>
-        <p><strong>Desmame Noturno, será necessário?</strong></p>
+        <p>I'll guide you through the emotional side of your baby's sleep!</p>
+        <p><strong>Night weaning—is it necessary?</strong></p>
         <ul>
-          <li>Você vai entender a importância dos hormônios Cortisol e Ocitocina, no sono;</li>
-          <li>Como a ausência emocional dos pais pode atrapalhar o sono do bebê;</li>
-          <li>Uma técnica excelente para a eliminação de uma mamada do sono noturno, sem choro e sem desmame.</li>
+          <li>You'll understand the role of cortisol and oxytocin in sleep;</li>
+          <li>How parents' emotional absence can affect baby's sleep;</li>
+          <li>A great technique to drop one night feeding without crying and without weaning.</li>
         </ul>
         <p>
-          "Meu Deus! Que incrível, Karlinha! Então até aqui, meu bebê já vai estar dormindo a noite inteira?" 🙏🏻
+          "Wow, that's amazing, Karlinha! So by now will my baby be sleeping through the night?" 🙏🏻
           <br /><br />
-          Talvez! É bem possível que SIM! ♥️
+          Maybe! It's very possible—YES! ♥️
           <br /><br />
-          Até esta etapa, onde já organizamos os horários de dormir a noite, horários da soneca, 
-          já organizamos o ambiente de sono e o emocional: Muitos bebês já dormem a noite INTEIRA! 🎉
-          Ou já estão dormindo muito bem, com apenas UMA mamada, por exemplo 😉
+          By this step, once we've organized bedtime, nap schedule, sleep environment and emotions: many babies are already sleeping the WHOLE night! 🎉
+          Or they're sleeping much better with just ONE feeding, for example 😉
         </p>
       </>
     ),
   },
   {
-    title: 'Etapa 5 - Fisiologia do Sono',
+    title: 'Step 5 - Physiology of Sleep',
     emoji: '🧠',
     content: (
       <>
-        <p>Agora, você vai entender TU-DO sobre a fisiologia do sono e tornar mais clara cada etapa do dormir, para você!</p>
+        <p>Now you'll understand EVERYTHING about the physiology of sleep and each stage of sleep will be clear to you.</p>
         <ul>
-          <li>Vai aprender sobre sono Rem e NRem;</li>
-          <li>Ciclos de sono;</li>
-          <li>Qual o motivo dos bebês acordarem tanto;</li>
+          <li>You'll learn about REM and NREM sleep;</li>
+          <li>Sleep cycles;</li>
+          <li>Why babies wake so often;</li>
         </ul>
         <p>
-          Você vai sair dessa fase, entendendo mais sobre sinapses cerebrais e compreendendo 
-          como alguns fatores podem influenciar negativamente no sono do seu bebê.
+          You'll finish this phase understanding brain synapses and how certain factors
+          can negatively affect your baby's sleep.
         </p>
       </>
     ),
   },
   {
-    title: 'Etapa 6, 7 e 8 - Ajustes finais',
+    title: 'Steps 6, 7 and 8 - Final adjustments',
     emoji: '✅',
     content: (
       <>
         <p>
-          Aqui trabalharemos os ajustes finais e também super importantes para a eficácia 
-          de todo o método, ao longo do tempo.
+          Here we work on the final, super important adjustments for the method to work
+          effectively over time.
         </p>
-        <p>Veremos pontos mais específicos, como:</p>
+        <p>We cover more specific topics, such as:</p>
         <ul>
-          <li>Retirada do bebê da cama compartilhada, para os pais que querem isso;</li>
-          <li>Desmame noturno, nos casos raros em que é necessário;</li>
-          <li>E outras técnicas para que o seu bebê enfim, durma bem e a noite toda.</li>
+          <li>Moving baby out of the family bed, for parents who want that;</li>
+          <li>Night weaning in the rare cases when it's needed;</li>
+          <li>And other techniques so your baby finally sleeps well all night.</li>
         </ul>
         <p>
-          Ou seja: É aqui, ao final da Etapa 8, que o seu bebê vai dormir noites inteirinhas, 
-          se você tiver aplicando todo o conteúdo ensinado até então.
+          So: by the end of Step 8, your baby will be sleeping through the night
+          if you've been applying everything taught so far.
           <br /><br />
-          Acredite! É real: VOCÊS IRÃO DORMIR!
+          Believe it—it's real: YOU WILL SLEEP!
         </p>
       </>
     ),
   },
   {
-    title: 'Módulo de Futuro',
+    title: 'Future Module',
     emoji: '🚀',
     content: (
       <>
         <p>
-          Ao final do método, teremos esse módulo para te preparar para situações esporádicas, 
-          que eventualmente vão acabar acontecendo:
+          At the end of the method, we have this module to prepare you for situations
+          that will eventually come up:
         </p>
         <ul>
-          <li>Quando saírem da rotina, por algum motivo;</li>
-          <li>Quando viajarem;</li>
-          <li>Quando seu bebê ficar doentinho, tomar vacina, nascer um dentinho;</li>
-          <li>Ou quando ele passar por um salto de desenvolvimento.</li>
+          <li>When you're off routine for some reason;</li>
+          <li>When you travel;</li>
+          <li>When your baby is under the weather, gets vaccines, or cuts a tooth;</li>
+          <li>Or when they go through a developmental leap.</li>
         </ul>
         <p>
-          Eu não vou te deixar sozinha, de jeito nenhum!
+          I won't leave you on your own—no way!
           <br /><br />
-          Vou te orientar como agir em cada um desses passos, para que o seu neném amado e 
-          querido, continue dormindo bem e a noite toda! 😉
+          I'll guide you on how to handle each of these situations so your little one
+          keeps sleeping well all night! 😉
           <br /><br />
-          <strong>LEMBRE-SE QUE:</strong> Você pode e deve solicitar nossa ajuda, em qualquer 
-          momento do método!
+          <strong>REMEMBER:</strong> You can and should ask for our help at any
+          point in the method!
           <br /><br />
-          Envie suas dúvidas, porque nós estaremos aqui para segurar na sua mão e fazer todo 
-          o passo a passo, com você!
+          Send your questions, because we're here to hold your hand and walk through
+          every step with you!
           <br /><br />
-          Ok?
+          Okay?
         </p>
       </>
     ),
@@ -185,7 +184,7 @@ export default function CourseModules() {
     <section className="course-modules">
       <div className="container">
         <h2 className="modules-title">
-          Conheça passo a passo do método que irá salvar suas noites de sono!
+          See step-by-step the method that will save your sleep!
         </h2>
         <div className="modules-list">
           {modules.map((mod, i) => (

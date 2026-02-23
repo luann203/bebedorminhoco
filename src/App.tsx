@@ -6,7 +6,7 @@ import Pricing from './components/Pricing'
 import Testimonials from './components/Testimonials'
 import DoctorProfile from './components/DoctorProfile'
 import FAQ from './components/FAQ'
-import Footer from './components/Footer'
+import FinalCTA from './components/FinalCTA'
 
 function App() {
   return (
@@ -19,7 +19,7 @@ function App() {
       <Testimonials />
       <DoctorProfile />
       <FAQ />
-      <Footer />
+      <FinalCTA />
     </>
   )
 }

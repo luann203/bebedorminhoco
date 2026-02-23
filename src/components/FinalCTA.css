@@ -1,0 +1,11 @@
+.final-cta {
+  padding: 60px 0 80px;
+  background: var(--color-cream);
+  text-align: center;
+}
+
+.final-cta-btn {
+  display: inline-block;
+  padding: 20px 48px;
+  font-size: 1.2rem;
+}

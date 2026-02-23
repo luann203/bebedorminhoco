@@ -4,23 +4,23 @@ export default function Features() {
   return (
     <section className="features">
       <div className="container">
-        <h2 className="features-title">O que você vai descobrir nele:</h2>
+        <h2 className="features-title">What you'll discover:</h2>
         <div className="features-grid">
           <div className="feature-card">
             <span className="feature-emoji">🌙</span>
-            <h3>Mitos e verdades sobre o sono dos bebês</h3>
+            <h3>Myths and truths about baby sleep</h3>
           </div>
           <div className="feature-card">
             <span className="feature-emoji">🧠</span>
-            <h3>Como dominar os 3 mecanismos responsáveis pelo sono</h3>
+            <h3>How to master the 3 mechanisms behind sleep</h3>
           </div>
           <div className="feature-card">
             <span className="feature-emoji">🛏️</span>
-            <h3>Quais as estratégias para o bom sono diurno e noturno</h3>
+            <h3>Strategies for better daytime and nighttime sleep</h3>
           </div>
           <div className="feature-card">
             <span className="feature-emoji">👶</span>
-            <h3>Como colocar em prática adaptando à sua realidade</h3>
+            <h3>How to put it into practice for your reality</h3>
           </div>
         </div>
       </div>

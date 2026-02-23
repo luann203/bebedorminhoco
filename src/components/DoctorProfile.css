@@ -24,14 +24,11 @@
   line-height: 1.8;
 }
 
-.doctor-photo-placeholder {
+.doctor-photo {
   width: 200px;
   height: 200px;
   margin: 0 auto;
-  background: var(--color-cream);
+  display: block;
   border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-text-light);
+  object-fit: cover;
 }

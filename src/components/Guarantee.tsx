@@ -8,15 +8,15 @@ export default function Guarantee() {
           <div className="guarantee-seal-ring">
             <div className="guarantee-seal-body">
               <span className="guarantee-seal-icon">✓</span>
-              <span className="guarantee-seal-days">7 dias</span>
-              <span className="guarantee-seal-label">garantia</span>
+              <span className="guarantee-seal-days">7 days</span>
+              <span className="guarantee-seal-label">guarantee</span>
             </div>
           </div>
         </div>
-        <h2 className="guarantee-title">Eu assumo o risco por você!</h2>
+        <h2 className="guarantee-title">I take the risk for you!</h2>
         <p className="guarantee-text">
-          Conheça nosso método! Se em até <strong>7 dias</strong> não ficar satisfeita com a 
-          compra (o que eu acho muito difícil), devolvemos seu investimento integralmente!
+          Try our method! If within <strong>7 days</strong> you're not satisfied with your
+          purchase (which I find very unlikely), we'll refund your investment in full!
         </p>
       </div>
     </section>

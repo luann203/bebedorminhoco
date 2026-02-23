@@ -5,31 +5,31 @@ export default function Hero() {
     <section className="hero">
       <div className="hero-content container">
         <div className="hero-head">
-          <h1 className="hero-title">As suas noites sem dormir estão chegando ao fim!</h1>
+          <h1 className="hero-title">Your sleepless nights are coming to an end!</h1>
           <h2 className="hero-subtitle">
-            Descubra como fazer o seu bebê dormir mais de 10 horas seguidas (de forma natural e gentil)
-            e recupere o prazer das suas noites de sono tranquilas!
+            Discover how to get your baby sleeping more than 10 hours straight (naturally and gently)
+            and enjoy peaceful nights of sleep again!
           </h2>
         </div>
         <div className="hero-method-block">
-          <h3 className="hero-method">Conheça o método</h3>
-        <h2 className="hero-brand">Bebê Dorminhoco</h2>
-        <p className="hero-tagline">para bebês de 0 a 2 anos</p>
+          <h3 className="hero-method">Discover the method</h3>
+        <h2 className="hero-brand">Sleepy Baby</h2>
+        <p className="hero-tagline">for babies 0 to 2 years old</p>
         <div className="hero-text">
           <p>
-            A falta de sono crônica pode desencadear crises de ansiedade, déficit de atenção, 
-            irritabilidade, sem falar das noites em claro com pais e bebês irritados. 
-            <strong> É um balde de água fria</strong> na qualidade de vida da sua família.
+            Chronic sleep deprivation can trigger anxiety, attention deficits,
+            irritability—not to mention endless nights with exhausted parents and fussy babies.
+            <strong> It takes a real toll</strong> on your family's quality of life.
           </p>
           <p>
-            Por isso criamos o método Bebê Dorminhoco, totalmente online e em vídeos, para que 
-            a harmonia de uma noite bem dormida volte ao seu lar. Além do curso online, você 
-            terá acesso a uma <strong>Consultora do Sono certificada</strong> para tirar suas 
-            dúvidas durante o todo o processo dentro da área de membros!
+            That's why we created the Sleepy Baby method, fully online and video-based, so
+            the peace of a good night's sleep can return to your home. Besides the online course, you
+            get access to a <strong>certified Sleep Consultant</strong> to answer your
+            questions throughout the entire process inside the members' area!
           </p>
         </div>
-        <a href="https://pay.hotmart.com/V89990767F?checkoutMode=10" className="btn-primary hero-cta" target="_blank" rel="noopener noreferrer">
-          Sim, quero o meu bebê dorminhoco
+        <a href="https://pay.hotmart.com/I103988905G?checkoutMode=10" className="btn-primary hero-cta" target="_blank" rel="noopener noreferrer">
+          Yes, I want my sleepy baby
         </a>
         </div>
       </div>
